@@ -39,13 +39,13 @@ streamlit run app.py
 «Проанализировать и упростить». Если Ollama не запущена, приложение покажет понятное
 сообщение и включит демо-режим (правила без нейросети).
 
-## 4. Научный эксперимент (пакетный прогон)
+## 4. Научный эксперимент
 
 ```bash
 python batch_experiment.py --input sample_texts --out experiment_results
 # варианты:
 python batch_experiment.py --level "Максимально просто"
-python batch_experiment.py --no-llm          # только правиловый режим (контрольная группа)
+python batch_experiment.py --no-llm          
 ```
 
 Результаты: `results.csv`, `results.xlsx`, `summary_stats.csv`, `conspects/*.md`.
@@ -78,8 +78,3 @@ python batch_experiment.py --no-llm          # только правиловый
 - Для более весомых выводов прогоните 20–30 текстов, добавьте контрольную группу (`--no-llm`)
   и проверьте значимость различий парным тестом (например, Уилкоксона).
 
-## Частые проблемы
-
-- `Ollama не запущена` → выполните `ollama serve`.
-- `Модель не найдена` → `ollama pull qwen2.5:3b`.
-- Первый запуск анализатора идёт дольше: Natasha загружает модели и строится словарь.
