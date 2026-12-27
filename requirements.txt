@@ -1,0 +1,8 @@
+natasha>=1.6.0,<2
+pymorphy3>=1.2.1
+pymorphy3-dicts-ru>=2.4
+requests>=2.31
+streamlit>=1.35,<1.50
+pandas>=2.0
+plotly>=5.20
+openpyxl>=3.1
